@@ -1,4 +1,10 @@
 *
 !.gitignore
-!agent/
-!agent/settings.json
+
+!/agent/
+!/agent/settings.json
+!/agent/pi-starship.toml
+
+!/agent/extensions/
+!/agent/extensions/pi-header.ts
+
