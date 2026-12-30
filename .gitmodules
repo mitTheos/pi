@@ -1,0 +1,3 @@
+[submodule "agent/git-local/pi-interactive-subagents"]
+	path = agent/git-local/pi-interactive-subagents
+	url = https://github.com/mitTheos/pi-interactive-subagents

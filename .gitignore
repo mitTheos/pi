@@ -8,3 +8,5 @@
 !/agent/extensions/
 !/agent/extensions/pi-header.ts
 
+!/agent/git-local/
+!/agent/git-local/pi-interactive-subagents
