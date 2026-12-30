@@ -1,4 +1,3 @@
 *
-!.gitignore
-!agent/.settings.json
-
+!agent/
+!agent/settings.json
