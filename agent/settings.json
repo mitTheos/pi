@@ -1,16 +1,18 @@
 {
   "lastChangelogVersion": "1.12.0",
   "defaultProvider": "anthropic",
-  "defaultModel": "claude-opus-5-5",
+  "defaultModel": "claude-opus-5-6",
   "packages": [
     "git:github.com/amosblomqvist/pi-dictate",
     "git-local/pi-interactive-subagents",
     "npm:pi-mcp-adapter",
-    "npm:@juicesharp/rpiv-todo"
+    "npm:@juicesharp/rpiv-todo",
+    "npm:@narumitw/pi-starship"
   ],
   "hideThinkingBlock": true,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1"
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:@narumitw/pi-starship\",\"scope\":\"user\"}": "0.70.7"
   },
   "extensions": ["-builtin:mcp"],
   "warnings": {
